@@ -9,6 +9,7 @@ description = "Smart file organizer: desktop app, local service and browser brid
 # 3.12 is the first version whose shutil.copy2 keeps NTFS alternate streams, so
 # files moved between drives keep Windows' "downloaded from the internet" mark.
 requires-python = ">=3.12"
+license = "AGPL-3.0-or-later"
 dependencies = [
   "fastapi>=0.115",
   "uvicorn>=0.30",

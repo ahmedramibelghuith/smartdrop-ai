@@ -8,6 +8,7 @@ propose un nom et l'un de vos dossiers existants, puis déplace le fichier aprè
 ![Plateforme : Windows](https://img.shields.io/badge/plateforme-Windows-0f766e)
 ![Python 3.12+](https://img.shields.io/badge/Python-3.12%2B-3776ab)
 ![Chrome et Edge](https://img.shields.io/badge/extension-Chrome%20%7C%20Edge-4285f4)
+[![Licence : AGPL v3](https://img.shields.io/badge/licence-AGPL%20v3-blue)](LICENSE)
 
 ![L'application de bureau affichant six fichiers avec les noms et dossiers proposés](docs/images/desktop.png)
 
@@ -196,5 +197,9 @@ Définissez `SMARTDROP_HOME` pour séparer les données de test de vos paramètr
 
 ## Licence
 
-Aucune licence n'a encore été choisie : tous les droits sont réservés. SmartDrop utilise PyMuPDF,
-disponible sous licence AGPL ou commerciale. Vérifiez ses conditions avant de distribuer l'application.
+Copyright (C) 2026 Ahmed Rami Belghuith
+
+SmartDrop est un logiciel libre distribué sous la [licence publique générale GNU Affero](LICENSE),
+version 3 ou ultérieure. Vous pouvez l'utiliser, le modifier et le partager. Si vous le distribuez, ou si
+vous laissez d'autres personnes utiliser une version modifiée via un réseau, vous devez leur proposer son
+code source sous la même licence. Il est fourni sans aucune garantie.
