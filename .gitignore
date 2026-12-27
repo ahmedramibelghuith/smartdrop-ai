@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.egg-info/
+.venv/
+.pytest_cache/
+build/
+dist/
+
+# Extension
+node_modules/
+.output/
+.wxt/
+
+# Secrets and local state
+.env
+.env.*
+*.pem
+*.db
+
+# Windows metadata seen through WSL
+*:Zone.Identifier
